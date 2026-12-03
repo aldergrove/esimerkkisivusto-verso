@@ -1,8 +1,8 @@
-# Puheterapia Verso 0.1
-Kuvitteellinen viisisivuinen demo. Ei oikea terveyspalvelu.
+# Esimerkkisivusto Verso 0.1
+Kuvitteellinen viisisivuinen demo.
 
 ## Julkaisu GitHub Pagesissa
-1. Luo GitHubissa julkinen repository, esimerkiksi puheterapia-verso.
+1. Luo GitHubissa julkinen repository, esimerkiksi esimerkkisivusto-verso.
 2. Pura ZIP ja lataa kaikki tiedostot sekä assets-kansio repositorion juureen. Säilytä myös .nojekyll.
 3. Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
 4. Avaa Pages-asetusten näyttämä URL. Paikallisesti voit avata index.html-tiedoston.
